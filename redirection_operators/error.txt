@@ -1,0 +1,7 @@
+Command 'lzl' not found, did you mean:
+  command 'lz4' from snap lz4 (1.9.4)
+  command 'lz4' from deb lz4
+  command 'lzd' from deb lzd
+  command 'zl' from deb zenlisp
+  command 'lz' from deb mtools
+See 'snap info <snapname>' for additional versions.

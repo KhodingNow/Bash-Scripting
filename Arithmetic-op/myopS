@@ -1,0 +1,16 @@
+#!bin/bash
+
+let result="3*4"
+echo "${result}"
+
+let  result="8*5"
+echo "${result}"
+
+let result="10+100"
+echo "${result}"
+
+let result="100-91"
+echo "${result}"
+
+let result="300/3"
+echo "${result}"
